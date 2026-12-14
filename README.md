@@ -17,7 +17,7 @@ EU citizen (Italy) · Open to international relocation · Italian native · Engl
 - WebXR/WebSocket command path and WebRTC stereo video
 - dual IMX708 cameras, BNO085 IMU and six servo actuators
 - SPI telemetry, deadman, watchdog and joint-limit safety
-- measured 38–65 ms glass-to-glass video latency, depending on configuration
+- estimated 38–65 ms video latency, depending on configuration
 - experimental [ROS 2 migration](https://github.com/corgiolu-labs/jonny5_ROS2_VR) with custom messages, URDF/Xacro, hardware and VR bridges, Docker deployment and hardware-free smoke testing
 
 **[Repository](https://github.com/corgiolu-labs/jonny5) · [Demo video](https://youtu.be/Z4k5WhVlsj8) · [ROS 2 workspace](https://github.com/corgiolu-labs/jonny5_ROS2_VR)**
