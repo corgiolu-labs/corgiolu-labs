@@ -25,9 +25,7 @@ EU citizen (Italy) · Open to international relocation · Italian native · Engl
 ## Selected engineering projects
 
 - [UAV LoRa transponder](https://github.com/corgiolu-labs/uav-lora-transponder) — 868 MHz interrogation-response link, GPS reporting and radar visualizer
-- [RASPYNVERTER](https://github.com/corgiolu-labs/raspinverter) — Modbus RTU and serial-protocol reverse engineering, SQLite logging and Flask/PWA monitoring
 - [DED powder-flow sensor](https://github.com/corgiolu-labs/ded-powder-flow-sensor) — experimental RF/inductive sensing, signal analysis and closed-loop feeder prototype
-- [ESP32 radar tracking](https://github.com/corgiolu-labs/esp32-radar-tracking) — servo scanning, ultrasonic tracking, Bluetooth telemetry and Android UI
 - [PCB design journey](https://github.com/corgiolu-labs/pcb-design-journey) — KiCad/CADSTAR, RF and mixed-signal boards, fabrication, bring-up and validation
 
 ## Engineering stack
